@@ -1,0 +1,10 @@
+version: '3'
+services:
+  portfolio:
+    image: kens091521/portfolio:latest
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./public:/app/public
+      - ./data:/app/data
+      - ./src/components/previews:/app/src/components/previews
